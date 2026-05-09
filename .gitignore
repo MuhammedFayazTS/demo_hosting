@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Environment variables — never commit your real .env
+.env
+
+# React build output (generated, not source)
+client/dist/
+
+# Server public folder contents (copied from client/dist after build)
+server/public/*
+!server/public/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
